@@ -15,6 +15,7 @@ Inicialmente, se tuvo pensado realizar una implementación con corte laser para 
 Se realizó un primer prototipo empleando tubería PVC de 3/4 de pulgada, el cual fue una prueba de uso para el sistema de amortiguamiento. La sujeción al manipulador no se consideró en este primer prototipo. Este, empleó 3 piezas sencillas, además del marcador: un resorte de compresión, dos tapones de PVC, y tubería PVC de 3/4 de pulgada. El ensamble de este prototipo está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%201/Piezas/PortaMarcadorV1.zip).
 ![imagen](https://user-images.githubusercontent.com/37418973/188241380-1994e55b-15fa-447c-9c6d-374a2507e502.png)
 
+![IMG_20220902_171700](https://user-images.githubusercontent.com/37418973/188243499-a2f010ac-8113-42e3-9338-007327b2b5ec.jpg)
 
 
 ![imagen](https://user-images.githubusercontent.com/37418973/188241415-268e41b1-b302-4403-b234-ac04aab97332.png)
