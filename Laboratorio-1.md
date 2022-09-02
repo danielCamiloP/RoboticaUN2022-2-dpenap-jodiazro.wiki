@@ -45,6 +45,9 @@ _incluir la foto de la pieza en la wiki, y el archivo en el repo_
 
 ## 2. Creación de la rutina en RobotStudio
 
+
+
+El código RAPID generado en RobotStudio está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Programa).
 ## 3. Calibración de WorkObject y el TCP
 
 ## Resultados obtenidos:
