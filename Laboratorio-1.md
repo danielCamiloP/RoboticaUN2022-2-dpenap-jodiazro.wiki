@@ -1,14 +1,20 @@
 # Laboratorio 1:
 
 Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de laboratorio](https://drive.google.com/file/d/1QWpUlpYBDUoxqE4SV9C-kLyya-UzKv4b/view), fueron: 
-1. La creación de una rutina en RobotStudio que permitiera realizar el dibujo de las iniciales del grupo, y un dibujo. 
-2. El diseño y fabricación de una herramienta porta-marcador, cuya fabricación empleó unicamente piezas estandarizadas de tubería PVC con un mínimo trabajo de mecanizado adicional. 
+1. El diseño y fabricación de una herramienta porta-marcador, cuya fabricación empleó unicamente piezas estandarizadas de tubería PVC con un mínimo trabajo de mecanizado adicional. 
+2. La creación de una rutina en RobotStudio que permitiera realizar el dibujo de las iniciales del grupo, y un dibujo. 
 3. La calibración de un WorkObject y un TCP (Tool Center Point) tanto en modelado como calibración manual empleando el FlexPendant en el laboratorio.
 
 Siguiendo este orden de ideas, se presentan los avances realizados a continuación.
 
-## 1. Creación de la rutina en RobotStudio
+## 1. Diseño y fabricación de la herramienta porta-marcador
+La herramienta porta-marcador, siguiendo la sugerencia del profesor, debe tener dos funciones: sujetar un marcador de manera adecuada al manipulador ABB IRB 140, y permitir un amortiguamiento para proteger la punta del marcador cuando esta haga contacto.
 
-## 2. Diseño y fabricación de la herramienta porta-marcador
+Inicialmente, se tuvo pensado realizar una implementación con corte laser para la herramienta porta-marcador. Sin embargo, como la cortadora laser de la universidad no estuvo disponible, se descartó este diseño inicial con corte laser. Sin embargo, se consideró después el uso de elementos comerciales como lo es la tubería en PVC. 
+
+Se realizó un primer prototipo empleando tubería PVC de 3/4 de pulgada, el cual fue una prueba de uso para el sistema de amortiguamiento. La sujeción al manipulador no se consideró en este primer prototipo. Este, empleó 3 piezas sencillas, además del marcador: un resorte de compresión, dos tapones de PVC, y tubería PVC de 3/4 de pulgada. El ensamble de este primer prototipo está disponible 
+
+
+## 2. Creación de la rutina en RobotStudio
 
 ## 3. Calibración de WorkObject y el TCP
