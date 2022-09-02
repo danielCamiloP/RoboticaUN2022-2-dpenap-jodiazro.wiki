@@ -12,6 +12,7 @@ La herramienta porta-marcador, siguiendo la sugerencia del profesor, debe tener 
 
 Inicialmente, se tuvo pensado realizar una implementación con corte laser para la herramienta porta-marcador. Sin embargo, como la cortadora laser de la universidad no estuvo disponible, se descartó este diseño inicial con corte laser. Sin embargo, se consideró después el uso de elementos comerciales como lo es la tubería en PVC. 
 
+### Primer prototipo
 Se realizó un primer prototipo empleando tubería PVC de 3/4 de pulgada, el cual fue una prueba de uso para el sistema de amortiguamiento. La sujeción al manipulador no se consideró en este primer prototipo. Este, empleó 3 piezas sencillas, además del marcador: un resorte de compresión, dos tapones de PVC, y tubería PVC de 3/4 de pulgada. El ensamble de este prototipo está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%201/Piezas/PortaMarcadorV1.zip).
 ![imagen](https://user-images.githubusercontent.com/37418973/188241380-1994e55b-15fa-447c-9c6d-374a2507e502.png)
 
@@ -22,6 +23,29 @@ Se realizó un primer prototipo empleando tubería PVC de 3/4 de pulgada, el cua
 
 ![IMG_20220902_171755](https://user-images.githubusercontent.com/37418973/188243420-7fd36f35-e68f-4ce2-a180-1b6cf5547c29.jpg)
 
+### Segundo prototipo
+Posteriormente, se optó por tubería de menor tamaño, de media pulgada, para realizar una segunda versión que permitiera un mejor acople al manipulador, así como un acople que no resultara con el TCP de la herramienta directamente ortogonal al plato portaheramienta del manipulador.
+
+![HerramientaMontada](https://user-images.githubusercontent.com/37418973/188243871-f6dbae7c-2d2a-4a35-9300-228ac9ae3be5.jpg)
+
+Para esta versión de la herramienta se empleó un acople en T, dos tapones de tubería, una tuerca M12 que ajusta a presión dentro del tubo, y dos tubos para completar el armazón de la herramienta. Se empleó también el mismo resorte que se usó para el primer prototipo, y uno de los porta-mandriles del laboratorio de robótica. Todo el ensamble se modelo pieza a pieza en inventor, y está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%201/Piezas/PortaMarcadorV2.zip).
+
+![imagen](https://user-images.githubusercontent.com/37418973/188244092-c8ffbb14-a810-46ad-b1a5-ddbb8a7c1be5.png)
+![EnsambleV2](https://user-images.githubusercontent.com/37418973/188244213-180b4797-1c27-4775-ad22-5b7dd5da7d51.jpg)
+
+![imagen](https://user-images.githubusercontent.com/37418973/188244123-282f95d5-3213-43b4-b2bb-04f13d6e22de.png)
+![ExplosionadoV2](https://user-images.githubusercontent.com/37418973/188244220-4d52081b-03fb-4877-8f83-212e67ee1907.jpg)
+
+### Planos y consideraciones
+Los planos de ensamble se presentan en formato pdf en [la carpeta de "Piezas"](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Piezas) del Laboratorio 1.
+
+Es importante tener en cuenta para un mejor desarrollo de las herramientas, que estas deben modelarse con el sistema de coordenadas empleado por RobotStudio inicialmente, es decir, el plano XY correspondiente al suelo, y el eje Z correspondiente a la altura de un punto respecto al suelo. Adicionalmente, para poder realizar correctamente la trayectoria a seguir, fue necesario elaborar un modelo de los tableros del laboratorio, así como el camino a seguir por la herramienta. Esta pieza se muestra en la carpeta de Piezas.
+
+_incluir la foto de la pieza en la wiki, y el archivo en el repo_
+
 ## 2. Creación de la rutina en RobotStudio
 
 ## 3. Calibración de WorkObject y el TCP
+
+## Resultados obtenidos:
+Se pueden observar videos del trabajo realizado en la práctica de laboratorio en la [playlist de Youtube](https://www.youtube.com/watch?v=54GIHU4CSFg&list=PLyixlZp4TwkFeWrzP6MWD1SOOC_9euwUV)
