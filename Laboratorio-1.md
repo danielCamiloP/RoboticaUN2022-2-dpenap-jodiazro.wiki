@@ -51,7 +51,10 @@ Posteriormente se pasó a realizar montaje de la estación de trabajo en RobotSt
 
 
 El código RAPID generado en RobotStudio está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Programa).
+
 ## 3. Calibración de WorkObject y el TCP
+Al haber realizado modelos con buena precisión de la herramienta y del tablero borrable se pueden emplear tanto el TCP creado dentro de robotstudio, como el WorkObject definido por 4 puntos. Estos valores después fueron modificados considerando el movimiento realizado en el video ["Calibración del WorkObject"](https://youtu.be/54GIHU4CSFg)
+
 
 ## Resultados obtenidos:
 Se pueden observar videos del trabajo realizado en la práctica de laboratorio en la [playlist de Youtube](https://www.youtube.com/watch?v=54GIHU4CSFg&list=PLyixlZp4TwkFeWrzP6MWD1SOOC_9euwUV)
