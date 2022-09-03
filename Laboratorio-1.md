@@ -39,12 +39,15 @@ Para esta versión de la herramienta se empleó un acople en T, dos tapones de t
 ### Planos y consideraciones
 Los planos de ensamble se presentan en formato pdf en [la carpeta de "Piezas"](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Piezas) del Laboratorio 1.
 
-Es importante tener en cuenta para un mejor desarrollo de las herramientas, que estas deben modelarse con el sistema de coordenadas empleado por RobotStudio inicialmente, es decir, el plano XY correspondiente al suelo, y el eje Z correspondiente a la altura de un punto respecto al suelo. Adicionalmente, para poder realizar correctamente la trayectoria a seguir, fue necesario elaborar un modelo de los tableros del laboratorio, así como el camino a seguir por la herramienta. Esta pieza se muestra en la carpeta de Piezas.
+Es importante tener en cuenta para un mejor desarrollo de las herramientas, que estas deben modelarse con el sistema de coordenadas empleado por RobotStudio inicialmente, es decir, el plano XY correspondiente al suelo, y el eje Z correspondiente a la altura de un punto respecto al suelo. Adicionalmente, para poder realizar correctamente la trayectoria a seguir, fue necesario elaborar un modelo de los tableros del laboratorio, así como el camino a seguir por la herramienta. Esta pieza se muestra en la carpeta de Piezas, en este [link](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%201/Piezas/PortaMarcadorV2/Workspaces/Workspace/TableroBorrable.ipt).
 
-_incluir la foto de la pieza en la wiki, y el archivo en el repo_
+![image](https://user-images.githubusercontent.com/42346344/188250839-4a521267-980a-4002-8469-576465d29e19.png)
+
+
+
 
 ## 2. Creación de la rutina en RobotStudio
-
+Posteriormente se pasó a realizar montaje de la estación de trabajo en RobotStudio. Se importaron las librerías correspondientes al robot IC-140 Primero se crea una nueva herramienta a partir del modelo digital del portamarcador construido anteriormente. 
 
 
 El código RAPID generado en RobotStudio está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Programa).
