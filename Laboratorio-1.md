@@ -47,7 +47,16 @@ Es importante tener en cuenta para un mejor desarrollo de las herramientas, que 
 
 
 ## 2. Creación de la rutina en RobotStudio
-Posteriormente se pasó a realizar montaje de la estación de trabajo en RobotStudio. Se importaron las librerías correspondientes al robot IC-140 Primero se crea una nueva herramienta a partir del modelo digital del portamarcador construido anteriormente. 
+Posteriormente se pasó a realizar montaje de la estación de trabajo en RobotStudio. Primero se importaron las librerías correspondientes al robot IRB-140 y a su respectivo controlador de referencia IRC-5. 
+![image](https://user-images.githubusercontent.com/42346344/188252238-9a2f4130-6eae-4ac3-ba1f-5a800c0d5d70.png)
+
+Luego se crea una nueva herramienta a partir del modelo digital del portamarcador construido anteriormente, se ajusta el TCP a la punta del marcador y se inserta en el robot. 
+![image](https://user-images.githubusercontent.com/42346344/188252135-c1aac940-a3cf-4902-86f1-e4fbe3ff6a8b.png)
+
+Posteriormente se crea un nuevo objeto de trabajo a partir del modelo digital creado para representar el tablero sobre el que se va a dibujar. Se sitúa este objeto en el primer cuadrante del plano XY, con uno de los bordes colindando con el eje X y manteniendo una cierta distancia al robot en la dirección de X.
+
+![image](https://user-images.githubusercontent.com/42346344/188252324-e9603804-280e-4191-88b3-c61fd5671cac.png)
+
 
 
 El código RAPID generado en RobotStudio está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Programa).
