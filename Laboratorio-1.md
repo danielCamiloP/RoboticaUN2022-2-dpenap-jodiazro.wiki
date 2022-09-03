@@ -57,7 +57,10 @@ Posteriormente se crea un nuevo objeto de trabajo a partir del modelo digital cr
 
 ![image](https://user-images.githubusercontent.com/42346344/188252324-e9603804-280e-4191-88b3-c61fd5671cac.png)
 
-
+Ya con todos los elementos necesarios en la estación de trabajo se desarrolla el programa. Se usa la herramienta de trayectoria automática para rápidamente crear trayectorias siguiendo los bordes definidos por el modelo del tablero borrable. Se ajusta una velocidad de 30, y una zona de 10 para todas las instrucciones de movimiento. Adicionalmente se ajustan las configuraciones de los puntos tal que el robot haga las interpolaciones lo más sútiles posible.
+![image](https://user-images.githubusercontent.com/42346344/188253667-9a8efed1-a8d4-434e-93b5-67b2a1559df6.png)
+ 
+Se realiza una simulación para corroborar el correcto funcionamiento. Puede verse el video de la simulación ene este [link](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%201/Multimedia/RobotStudio%209-2.mp4).
 
 El código RAPID generado en RobotStudio está disponible [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%201/Programa).
 
