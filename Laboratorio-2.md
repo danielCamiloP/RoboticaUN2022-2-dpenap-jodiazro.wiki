@@ -49,6 +49,26 @@ Al correr el código se observa que la tortuga se movió una unidad en X. Ahora,
 
 ![image](https://user-images.githubusercontent.com/42346344/190549474-804b4d7a-c814-4c4e-8142-ac4c2b069e67.png)
 
+Si se crea una variable poseMsg se puede obtener el último mensaje del tópico con _subPose.LatestMessage_
+![image](https://user-images.githubusercontent.com/42346344/190549733-ebad711d-0c4f-4598-b663-e85758fb4f4a.png)
+
+Se puede comprobar que la implementación de _cmd_vel_ en el script de prueba dado funciona correctamente
+![image](https://user-images.githubusercontent.com/42346344/190550397-f2d8293d-8953-4bbe-80df-14b20d1213da.png)
+
+Se realiza el código para ejecutar la suscripción al tópico de pose
+ 
+![image](https://user-images.githubusercontent.com/42346344/190550701-e532cd61-40f0-4531-96af-3ca96f327c0e.png)
+
+Luego se implementa un código que permite alterar la pose del robot respecto a un marco de referencia fijo o absoluto
+![image](https://user-images.githubusercontent.com/42346344/190550955-a82daa58-f544-46a7-80cd-b7f6f723b65d.png)
+
+Posteriormente se implementa en otra sección un código que permite alterar la pose del robot respecto al marco de referencia relativo. Se le ordena de esta manera a la tortuga dibujar un cuadrado
+![image](https://user-images.githubusercontent.com/42346344/190551106-fe492cb3-6d31-4bf1-b72a-2954165082dc.png)
+
+Finalmente se implementa y ejecuta un script que finalice la conexión con el nodo
+![image](https://user-images.githubusercontent.com/42346344/190551312-3a3ec649-d3b2-4b44-b34f-a1d60ffeb7df.png)
+
+
 
 
 
