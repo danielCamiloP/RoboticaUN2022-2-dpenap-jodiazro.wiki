@@ -1,6 +1,6 @@
 # Laboratorio 2:
 
-Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de laboratorio](https://drive.google.com/file/d/1QWpUlpYBDUoxqE4SV9C-kLyya-UzKv4b/view), fueron: 
+Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de laboratorio](https://micampus.unal.edu.co/pluginfile.php/2415327/mod_resource/content/1/Laboratorio_2___Rob_tica_de_Desarrollo__Intro_a_ROS%20%281%29.pdf), fueron: 
 
 1. La implementación de un script en Matlab que permita la suscripción al tópico de pose de simulación se tortuga, así como el envío de nuevos valores de pose:  posición en el plano XY y su orientación.
 2. La creación de una rutina en RobotStudio que permitiera realizar el dibujo de las iniciales del grupo, y un dibujo. 
@@ -8,10 +8,48 @@ Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de l
 
 Pasos de la guía:
 
-##Familiarizarse con los comandos de mayor uso de la consola de Linux
+## Familiarizarse con los comandos de mayor uso de la consola de Linux
 Incluir los principales comandos basándose en el repo del compa (https://github.com/fegonzalez7/rob_unal_clase2)
 
 
 
 Se siguió también el tutorial de instalación de ROS de Jose Fajardo, Sebastian Realpe y Hans Toquica, donde se evidencia un correcto funcionamiento de ROS, con el ejemplo de desplazar el nodo de turtlesim usando las flechas del teclado:
-Se presentan primero los nodos y topics en el workspace de ROS
+
+Se presentan primero los nodos y topics en el workspace de ROS:
+![image](https://user-images.githubusercontent.com/42346344/190546221-809ac6d7-049b-4f36-b2ee-f51ee6ab7cc8.png)
+
+Se corre el comando _rosrunturtlesim turtle_teleop_key_ para poder mover la tortuga con las flechas:
+![image](https://user-images.githubusercontent.com/42346344/190546311-a7bbf640-0be2-4af1-8d0d-02b26e6ac81c.png)
+
+Se pueden visualizar los nodos y topics actualmente en Ros usando el comando _rqt_graph_
+![image](https://user-images.githubusercontent.com/42346344/190546392-e84f5afd-b3d4-4bb4-b32e-a1b9d037a39c.png)
+
+Se puede estar suscrito a la pose de al tortuga tomando el topic /turtle1/pose con el comando
+_rostopic echo /turtle1/pose_
+![image](https://user-images.githubusercontent.com/42346344/190547798-7add35df-ea9c-42a8-8644-b9369d2c2bb3.png)
+
+Se usa luego en una terminal diferente el comando rosrun turtlesim turtle_teleop_key con el fin de controlar la tortuga con las flechas de teclado y comprobar un correcto funcionamiento:
+![image](https://user-images.githubusercontent.com/42346344/190546656-6943eb46-ae33-4cb8-a07c-60d334f6bb38.png)
+
+Si se revisa la información del mensaje con _rosmsg info turtlesim/Pose_ se ve que consta de cinco parámetros, coordenadas X y Y de posición, orientación por ángulo \theta, velocidad lineal y velocidad angular.
+![image](https://user-images.githubusercontent.com/42346344/190548172-e5db2cd4-b4f2-4a5b-9d7a-a2d04c88e673.png)
+
+Para mover la tortuga con parámetros dados, se publica con cmd_vel, por ejemplo, para mover la tortuga en un arco de círculo
+
+![image](https://user-images.githubusercontent.com/42346344/190548474-550a1a16-491c-4418-9f53-1fae7f7c40a5.png)
+
+## Conexión de ROS con Matlab
+Lanzar dos terminales, en la primera inicializar  roscore, en la segunda correr turtlesim
+![image](https://user-images.githubusercontent.com/42346344/190548628-db3af4aa-1cad-4b74-81bf-6f9c358ed1f0.png)
+Ahora, siguiendo con el desarrollo de la guía, se realizará la conexión de ROS con Matlab. Se lanza una instancia de Matlab para Linux, con el toolbox de robótica instalado, creando un script con el código indicado por la guía. 
+
+![image](https://user-images.githubusercontent.com/42346344/190549021-975d7f48-667b-4fd2-b93f-c33391312e98.png)
+
+Al correr el código se observa que la tortuga se movió una unidad en X. Ahora, para poder realizar el script para generar un suscriptor, se tuvo en cuenta el msg info del tópico Pose, y msgType del tipo turtleSim/Pose
+
+![image](https://user-images.githubusercontent.com/42346344/190549474-804b4d7a-c814-4c4e-8142-ac4c2b069e67.png)
+
+
+
+
+
