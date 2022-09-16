@@ -2,23 +2,21 @@
 
 Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de laboratorio](https://micampus.unal.edu.co/pluginfile.php/2415327/mod_resource/content/1/Laboratorio_2___Rob_tica_de_Desarrollo__Intro_a_ROS%20%281%29.pdf), fueron: 
 
-1. La implementación de un script en Matlab que permita la suscripción al tópico de pose de simulación se tortuga, así como el envío de nuevos valores de pose:  posición en el plano XY y su orientación.
-2. La creación de una rutina en RobotStudio que permitiera realizar el dibujo de las iniciales del grupo, y un dibujo. 
-3. La calibración de un WorkObject y un TCP (Tool Center Point) tanto en modelado como calibración manual empleando el FlexPendant en el laboratorio.
+1. Una breve introducción a ROS con la herramienta de simulación de la Tortuga dada.
+2. La implementación de un script en Matlab que permita la suscripción al tópico de pose de simulación de tortuga, así como el envío de nuevos valores de pose: posición en el plano XY y su orientación y sea en un marco absoluto o relativo y posterior desconexión del nodo asociado.
+3. Python-
 
 Pasos de la guía:
 
 ## Familiarizarse con los comandos de mayor uso de la consola de Linux
 Incluir los principales comandos basándose en el repo del compa (https://github.com/fegonzalez7/rob_unal_clase2)
 
-
-
 Se siguió también el tutorial de instalación de ROS de Jose Fajardo, Sebastian Realpe y Hans Toquica, donde se evidencia un correcto funcionamiento de ROS, con el ejemplo de desplazar el nodo de turtlesim usando las flechas del teclado:
 
 Se presentan primero los nodos y topics en el workspace de ROS:
 ![image](https://user-images.githubusercontent.com/42346344/190546221-809ac6d7-049b-4f36-b2ee-f51ee6ab7cc8.png)
 
-Se corre el comando _rosrunturtlesim turtle_teleop_key_ para poder mover la tortuga con las flechas:
+Se corre el comando _rosrunt urtlesim turtle_teleop_key_ para poder mover la tortuga con las flechas:
 ![image](https://user-images.githubusercontent.com/42346344/190546311-a7bbf640-0be2-4af1-8d0d-02b26e6ac81c.png)
 
 Se pueden visualizar los nodos y topics actualmente en Ros usando el comando _rqt_graph_
@@ -68,6 +66,7 @@ Posteriormente se implementa en otra sección un código que permite alterar la 
 Finalmente se implementa y ejecuta un script que finalice la conexión con el nodo
 ![image](https://user-images.githubusercontent.com/42346344/190551312-3a3ec649-d3b2-4b44-b34f-a1d60ffeb7df.png)
 
+## Utilizando ROS con Python
 
 
 
