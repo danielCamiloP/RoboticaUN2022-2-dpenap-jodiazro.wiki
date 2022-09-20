@@ -4,7 +4,7 @@ Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de l
 
 1. Una breve introducción a ROS con la herramienta de simulación de la Tortuga dada.
 2. La implementación de un script en Matlab que permita la suscripción al tópico de pose de simulación de tortuga, así como el envío de nuevos valores de pose: posición en el plano XY y su orientación y sea en un marco absoluto o relativo y posterior desconexión del nodo asociado.
-3. Python-
+3. El diseño de un script en Python que permita el control de la tortuga en simulación a través de las teclas W, A, S, D, R y espacio del teclado y su implementación en un nuevo paquete modificado para ROS usando catkin.
 
 Pasos de la guía:
 
@@ -90,5 +90,5 @@ Se implementa una función para manejar el evento de que la tecla _Esc_ sea solt
 Se añade una pequeña sección donde se habilita el uso de interrupciones por parte de ROS
 ![image](https://user-images.githubusercontent.com/42346344/191154958-d5bdd8fc-0969-496c-b045-cc46ab0a0fcb.png)
 
-
+Luego se terminar la escritura del código, se lleva a cabo el proceso descrito en la guía correspondiente al empaquetado del script para su posterior uso en la simulación usando _catkin_. Ya con todo el proceso realizado, se abren las tres terminales de Linux, se inicia en la primera terminal el nodo maestro y en la segunda se inicia la simulación, como se ha hecho en puntos anteriores. Ya en la tercera terminal se ejecutan los comandos descritos en la guía y como tal el código de Python, que permite el control del robot con las teclas. Se puede ver 
 
