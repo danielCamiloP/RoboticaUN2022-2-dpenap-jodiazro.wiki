@@ -43,17 +43,18 @@ Ahora, siguiendo con el desarrollo de la guía, se realizará la conexión de RO
 
 ![image](https://user-images.githubusercontent.com/42346344/190549021-975d7f48-667b-4fd2-b93f-c33391312e98.png)
 
-Al correr el código se observa que la tortuga se movió una unidad en X. Ahora, para poder realizar el script para generar un suscriptor, se tuvo en cuenta el msg info del tópico Pose, y msgType del tipo turtleSim/Pose
+Al correr el código se observa que la tortuga se movió una unidad en X. 
+Ahora, para implementar el script que generar el suscriptor, se tuvo en cuenta la información dada por el comando _msg info_ en el tópico Pose, y  _msgType_ del tipo _turtleSim/Pose_. 
 
 ![image](https://user-images.githubusercontent.com/42346344/190549474-804b4d7a-c814-4c4e-8142-ac4c2b069e67.png)
 
-Si se crea una variable poseMsg se puede obtener el último mensaje del tópico con _subPose.LatestMessage_
+Si se crea una variable poseMsg se puede obtener el último mensaje del tópico con _subPose.LatestMessage_. 
 ![image](https://user-images.githubusercontent.com/42346344/190549733-ebad711d-0c4f-4598-b663-e85758fb4f4a.png)
 
 Se puede comprobar que la implementación de _cmd_vel_ en el script de prueba dado funciona correctamente
 ![image](https://user-images.githubusercontent.com/42346344/190550397-f2d8293d-8953-4bbe-80df-14b20d1213da.png)
 
-Se realiza el código para ejecutar la suscripción al tópico de pose
+Se realiza el código para ejecutar la suscripción al tópico de pose.
  
 ![image](https://user-images.githubusercontent.com/42346344/190550701-e532cd61-40f0-4531-96af-3ca96f327c0e.png)
 
@@ -68,7 +69,9 @@ Finalmente se implementa y ejecuta un script que finalice la conexión con el no
 
 ## Utilizando ROS con Python
 
-Para empezar, se escribe el código en Python que va a permitir realizar el control de la tortuga basándose en el script _KeyControl_.
+Para empezar, se escribe el código en Python que va a permitir realizar el control de la tortuga basándose en el script _KeyControl_. Se importan todas la librerías necesarias, que incluyen el control de eventos de teclado, las conexiones a ROS, entre otras.
+![image](https://user-images.githubusercontent.com/42346344/191153197-08cf3198-55fb-464d-8ee0-8a7d85720376.png)
+Se define una función para crear un Publisher que modifique el comportamiento de la tortuga a través de _cmd_vel_
 
 
 
