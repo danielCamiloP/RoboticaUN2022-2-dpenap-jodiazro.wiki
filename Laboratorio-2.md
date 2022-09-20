@@ -90,5 +90,8 @@ Se implementa una función para manejar el evento de que la tecla _Esc_ sea solt
 Se añade una pequeña sección donde se habilita el uso de interrupciones por parte de ROS
 ![image](https://user-images.githubusercontent.com/42346344/191154958-d5bdd8fc-0969-496c-b045-cc46ab0a0fcb.png)
 
-Luego se terminar la escritura del código, se lleva a cabo el proceso descrito en la guía correspondiente al empaquetado del script para su posterior uso en la simulación usando _catkin_. Ya con todo el proceso realizado, se abren las tres terminales de Linux, se inicia en la primera terminal el nodo maestro y en la segunda se inicia la simulación, como se ha hecho en puntos anteriores. Ya en la tercera terminal se ejecutan los comandos descritos en la guía y como tal el código de Python, que permite el control del robot con las teclas. Se puede ver 
+Luego se terminar la escritura del código, se lleva a cabo el proceso descrito en la guía correspondiente al empaquetado del script para su posterior uso en la simulación usando _catkin_. Ya con todo el proceso realizado, se abren las tres terminales de Linux, se inicia en la primera terminal el nodo maestro y en la segunda se inicia la simulación, como se ha hecho en puntos anteriores. Ya en la tercera terminal se ejecutan los comandos descritos en la guía y como tal el código de Python, que permite el control del robot con las teclas.
+![image](https://user-images.githubusercontent.com/42346344/191158923-0f283006-6413-4886-b5bd-efe1f14c648a.png)
+
+Se puede ver el correcto funcionamiento del programa en el video guardado en este [link](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%202/FuncionamientoDeLaTortuga.webm).
 
