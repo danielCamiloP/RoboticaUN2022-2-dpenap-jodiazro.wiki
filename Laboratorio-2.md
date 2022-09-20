@@ -70,9 +70,13 @@ Finalmente se implementa y ejecuta un script que finalice la conexión con el no
 ## Utilizando ROS con Python
 
 Para empezar, se escribe el código en Python que va a permitir realizar el control de la tortuga basándose en el script _KeyControl_. Se importan todas la librerías necesarias, que incluyen el control de eventos de teclado, las conexiones a ROS, entre otras.
-![image](https://user-images.githubusercontent.com/42346344/191153197-08cf3198-55fb-464d-8ee0-8a7d85720376.png)
-Se define una función para crear un Publisher que modifique el comportamiento de la tortuga a través de _cmd_vel_
+![image](https://user-images.githubusercontent.com/42346344/191153647-e645f413-8a06-4e07-b45b-40dc14f3bf8e.png)
 
+Se define una función para crear un Publisher que modifique el comportamiento de la tortuga a través de _cmd_vel_
+![image](https://user-images.githubusercontent.com/42346344/191153623-62867ff9-8058-4fee-9df2-787a7e512b2a.png)
+
+Se define otra función para manejar el evento de que una tecla cualquiera sea presionada. Aquí se implementan las acciones que deben realizar las teclas W, A, S, D, R y espacio según los requerimientos de la guía (Moverse, girar, resetear la pose)
+![image](https://user-images.githubusercontent.com/42346344/191153932-0e3cb01b-6960-4202-8f19-9e1741a0debd.png)
 
 
 
