@@ -68,6 +68,7 @@ Finalmente se implementa y ejecuta un script que finalice la conexión con el no
 
 ## Utilizando ROS con Python
 
+Para empezar, se escribe el código en Python que va a permitir realizar el control de la tortuga.
 
 
 
