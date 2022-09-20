@@ -72,12 +72,23 @@ Finalmente se implementa y ejecuta un script que finalice la conexión con el no
 Para empezar, se escribe el código en Python que va a permitir realizar el control de la tortuga basándose en el script _KeyControl_. Se importan todas la librerías necesarias, que incluyen el control de eventos de teclado, las conexiones a ROS, entre otras.
 ![image](https://user-images.githubusercontent.com/42346344/191153647-e645f413-8a06-4e07-b45b-40dc14f3bf8e.png)
 
-Se define una función para crear un Publisher que modifique el comportamiento de la tortuga a través de _cmd_vel_
+Se define una función _pubVel_ para crear un Publisher que modifique el comportamiento de la tortuga a través de _cmd_vel_
 ![image](https://user-images.githubusercontent.com/42346344/191153623-62867ff9-8058-4fee-9df2-787a7e512b2a.png)
+
+Se diseña una función tpRel para que la posición de la tortuga sea modificada desde un marco relativo y usando el tópico _teleport_relative_ 
+![image](https://user-images.githubusercontent.com/42346344/191154256-50a925af-7182-4100-9b85-b984d745a316.png)
+
+Se diseña una función tpAbs para que la posición de la tortuga sea modificada desde un marco absoluto y usando el tópico _teleport_absolute_ 
+![image](https://user-images.githubusercontent.com/42346344/191154256-50a925af-7182-4100-9b85-b984d745a316.png)
 
 Se define otra función para manejar el evento de que una tecla cualquiera sea presionada. Aquí se implementan las acciones que deben realizar las teclas W, A, S, D, R y espacio según los requerimientos de la guía (Moverse, girar, resetear la pose)
 ![image](https://user-images.githubusercontent.com/42346344/191153932-0e3cb01b-6960-4202-8f19-9e1741a0debd.png)
 
+Se implementa una función para manejar el evento de que la tecla _Esc_ sea soltada y así salir del programa.
+![image](https://user-images.githubusercontent.com/42346344/191154734-8230c7c7-bf1f-4ecf-830d-a369e44a4c60.png)
+
+Se añade una pequeña sección donde se habilita el uso de interrupciones por parte de ROS
+![image](https://user-images.githubusercontent.com/42346344/191154958-d5bdd8fc-0969-496c-b045-cc46ab0a0fcb.png)
 
 
 
