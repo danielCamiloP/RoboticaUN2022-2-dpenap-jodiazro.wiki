@@ -9,8 +9,6 @@ Los resultados de aprendizaje del laboratorio, teniendo en cuenta la [guía de l
 Pasos de la guía:
 
 ## Familiarizarse con los comandos de mayor uso de la consola de Linux
-Incluir los principales comandos basándose en el repo del compa (https://github.com/fegonzalez7/rob_unal_clase2)
-
 Se siguió también el tutorial de instalación de ROS de Jose Fajardo, Sebastian Realpe y Hans Toquica, donde se evidencia un correcto funcionamiento de ROS, con el ejemplo de desplazar el nodo de turtlesim usando las flechas del teclado:
 
 Se presentan primero los nodos y topics en el workspace de ROS:
