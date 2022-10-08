@@ -8,9 +8,10 @@ Adicionalmente, se debió emplear la botonera dentro del LABSIR para el uso del 
 
 ## Trabajo realizado:
 ### Identificación de la Botonera y del módulo de entradas y salidas.
-La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 luces indicadoras, 3 selectores y parada de emergencia, solo se contaba con dos pulsadores, dos luces y la parada de emergencia cableadas e implementadas dentro del controlador y el Flex Pendant. Adicionalmente, se observó la ubicación del módulo dentro del controlador IRC5 y el estado de sus conexiones. Se presenta una imagen (de la botonera, ojalá) del módulo de entradas y salidas.
+La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 luces indicadoras, 3 selectores y parada de emergencia, además de otro conjunto de un interruptor de llave y un indicador azul. Solo dos pulsadores, dos luces y la parada de emergencia estaban cableadas e implementadas dentro del controlador y el Flex Pendant. Adicionalmente, se observó la ubicación del módulo dentro del controlador IRC5 y el estado de sus conexiones. Se presenta una imagen de la botonera y del módulo de entradas y salidas.
 
-> imagen de la botonera
+![WhatsApp Image 2022-10-07 at 8 37 04 PM](https://user-images.githubusercontent.com/37418973/194682445-1577f63e-2d9a-4f6f-8da6-16b9e9f04f85.jpeg)
+
 
 ![IMG_20220916_091001](https://user-images.githubusercontent.com/37418973/194679703-4b15ac40-f624-42a4-8ecf-2906292e11a0.jpg)
 
