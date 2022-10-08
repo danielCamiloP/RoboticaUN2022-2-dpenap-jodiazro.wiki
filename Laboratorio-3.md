@@ -6,3 +6,20 @@ Para este tercer laboratorio, se pretende cumplir con dos resultados de aprendiz
 
 Adicionalmente, se debió emplear la botonera dentro del LABSIR para el uso del módulo de entradas y salidas, accionando dos ciclos de trabajo distintos con el robot.
 
+## Trabajo realizado:
+### Identificación de la Botonera y del módulo de entradas y salidas.
+La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 luces indicadoras, 3 selectores y parada de emergencia, solo se contaba con dos pulsadores, dos luces y la parada de emergencia cableadas e implementadas dentro del controlador y el Flex Pendant. Adicionalmente, se observó la ubicación del módulo dentro del controlador IRC5 y el estado de sus conexiones. Se presenta una imagen (de la botonera, ojalá) del módulo de entradas y salidas.
+
+> imagen de la botonera
+
+![IMG_20220916_091001](https://user-images.githubusercontent.com/37418973/194679703-4b15ac40-f624-42a4-8ecf-2906292e11a0.jpg)
+
+
+### Programación en RAPID
+Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma.
+
+### Simulación del programa en RobotStudio.
+
+### Prueba de la implementación en laboratorio.
+Finalmente, luego del proceso de programación y simulación, se cargó el programa al Flex Pendant, y se corrigió el nombre de las entradas y salidas digitales para que estas fueran las programadas en el controlador. Una vez se hizo esta corrección, se corrió el programa varias veces para verificar su funcionamiento. Esta demostración se puede ver en video siguiendo [este enlace](https://youtu.be/hQ2QirJU9MY).
+
