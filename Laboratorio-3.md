@@ -17,36 +17,13 @@ La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 l
 
 
 ### Programación en RAPID
-Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma.
+Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma. En el código se implementó un ciclo infinito en el cual se comprobaba si el botón 1 o 2 era pulsado y se ejecutaban las acciones correspondientes, ejecutar la secuencia de dibujo o situar el manipulador en la pose de mantenimiento:
 
-`    PROC main()
-        !Añada aquí su código
-        SetDO SalDO_1,0;
-        Repeat:
-        
-        
-         IF EntDI_1=1 THEN
-            SetDO SalDO_2,0;
-            SetDO SalDO_1,1;
-            Aproximate;
-            J_Johan;
-            D_Diaz;
-            D_Daniel;
-            P_Pena;
-            Amogus_1;
-            Amogus_2;
-            GoHome_;
-         ELSEIF EntDI_2=1 THEN
-             SetDO SalDO_1,0;
-             SetDO SalDO_2,1;
-             Mant;
-         ENDIF
-        
-        
-        GOTO Repeat;`
+![image](https://user-images.githubusercontent.com/42346344/194684490-9709b00d-d574-442d-ba21-cf8cec6375ce.png)
+
 
 ### Simulación del programa en RobotStudio.
-Siguiendo [este enlace](pendiente), se puede ver la simulación del programa corriendo en RobotStudio.
+Siguiendo [este enlace](https://youtu.be/zghHFAdZu9U), se puede ver la simulación del programa corriendo en RobotStudio.
 
 ### Prueba de la implementación en laboratorio.
 Finalmente, luego del proceso de programación y simulación, se cargó el programa al Flex Pendant, y se corrigió el nombre de las entradas y salidas digitales para que estas fueran las programadas en el controlador. Una vez se hizo esta corrección, se corrió el programa varias veces para verificar su funcionamiento. Esta demostración se puede ver en video siguiendo [este enlace](https://youtu.be/hQ2QirJU9MY).
