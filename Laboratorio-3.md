@@ -19,6 +19,32 @@ La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 l
 ### Programación en RAPID
 Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma.
 
+`    PROC main()
+        !Añada aquí su código
+        SetDO SalDO_1,0;
+        Repeat:
+        
+        
+         IF EntDI_1=1 THEN
+            SetDO SalDO_2,0;
+            SetDO SalDO_1,1;
+            Aproximate;
+            J_Johan;
+            D_Diaz;
+            D_Daniel;
+            P_Pena;
+            Amogus_1;
+            Amogus_2;
+            GoHome_;
+         ELSEIF EntDI_2=1 THEN
+             SetDO SalDO_1,0;
+             SetDO SalDO_2,1;
+             Mant;
+         ENDIF
+        
+        
+        GOTO Repeat;`
+
 ### Simulación del programa en RobotStudio.
 Siguiendo [este enlace](pendiente), se puede ver la simulación del programa corriendo en RobotStudio.
 
