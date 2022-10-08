@@ -17,11 +17,11 @@ La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 l
 
 
 ### Programación en RAPID
-Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma. En el código se implementó un ciclo infinito en el cual se comprobaba si el botón 1 o 2 era pulsado y se ejecutaban las acciones correspondientes, ejecutar la secuencia de dibujo o situar el manipulador en la pose de mantenimiento:
+Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma. En el código se implementó un ciclo infinito en el cual se comprobaba si el botón 1 o 2 era pulsado y se ejecutaban las acciones correspondientes, ejecutar la secuencia de dibujo o situar el manipulador en la pose de mantenimiento. Los principales comandos utilizados fueron:
 
 ![image](https://user-images.githubusercontent.com/42346344/194684490-9709b00d-d574-442d-ba21-cf8cec6375ce.png)
 
-Se pueden ver los archivos generados en el proceso en este [link](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%203).
+Se pueden ver los archivos generados en el proceso en este [enlace](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%203).
 
 ### Simulación del programa en RobotStudio.
 Siguiendo [este enlace](https://youtu.be/zghHFAdZu9U), se puede ver la simulación del programa corriendo en RobotStudio.
