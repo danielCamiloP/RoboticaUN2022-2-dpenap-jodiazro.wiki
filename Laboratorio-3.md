@@ -19,6 +19,7 @@ La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 l
 Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma.
 
 ### Simulación del programa en RobotStudio.
+Siguiendo [este enlace](pendiente), se puede ver la simulación del programa corriendo en RobotStudio.
 
 ### Prueba de la implementación en laboratorio.
 Finalmente, luego del proceso de programación y simulación, se cargó el programa al Flex Pendant, y se corrigió el nombre de las entradas y salidas digitales para que estas fueran las programadas en el controlador. Una vez se hizo esta corrección, se corrió el programa varias veces para verificar su funcionamiento. Esta demostración se puede ver en video siguiendo [este enlace](https://youtu.be/hQ2QirJU9MY).
