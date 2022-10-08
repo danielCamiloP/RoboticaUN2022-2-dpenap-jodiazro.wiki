@@ -17,7 +17,7 @@ La botonera del LABSIR fue examinada, y se observó que de los 3 pulsadores, 3 l
 
 
 ### Programación en RAPID
-Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma. En el código se implementó un ciclo infinito en el cual se comprobaba si el botón 1 o 2 era pulsado y se ejecutaban las acciones correspondientes, ejecutar la secuencia de dibujo o situar el manipulador en la pose de mantenimiento. Los principales comandos utilizados fueron:
+Para implementar la programación de salidas digitales, se empleó el código del Laboratorio 1, donde al modificar la función Main del programa para escribir con el brazo, se pudo reutilizar algunas subrutinas para el proceso de dibujar. Adicionalmente, se programó en RobotStudio una posición de mantenimiento, donde el brazo se posiciona para permitir un facil acceso al plato porta herramienta para el cambio de la misma. En el código se implementó un ciclo infinito en el cual se comprobaba si el botón 1 o 2 era pulsado y se ejecutaban las acciones correspondientes, ejecutar la secuencia de dibujo o situar el manipulador en la pose de mantenimiento. Los principales comandos utilizados fueron SetDO (Set Digital Out) y observar el estado de las entradas al IRC5, como lo son EntDI_1 y EntDI_2.
 
 ![image](https://user-images.githubusercontent.com/42346344/194684490-9709b00d-d574-442d-ba21-cf8cec6375ce.png)
 
