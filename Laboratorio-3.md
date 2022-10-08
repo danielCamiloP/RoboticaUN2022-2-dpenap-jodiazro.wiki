@@ -21,6 +21,7 @@ Para implementar la programación de salidas digitales, se empleó el código de
 
 ![image](https://user-images.githubusercontent.com/42346344/194684490-9709b00d-d574-442d-ba21-cf8cec6375ce.png)
 
+Se pueden ver los archivos generados en el proceso en este [link](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/tree/main/Laboratorio%203).
 
 ### Simulación del programa en RobotStudio.
 Siguiendo [este enlace](https://youtu.be/zghHFAdZu9U), se puede ver la simulación del programa corriendo en RobotStudio.
