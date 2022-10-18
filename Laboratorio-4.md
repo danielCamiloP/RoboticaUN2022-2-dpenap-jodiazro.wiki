@@ -22,4 +22,4 @@ Una vez se ejecuta el script, se envia la tecla h para ir a la posición de home
 
 Más adelante se modificó este publisher para poder emplear las cinco posiciones requeridas por la guia, teniendo en cuenta que estas posiciones están dadas en radianes. 
 
-El funcionamiento de este script se presenta en el video [video](linkvideo).
+El funcionamiento de este script se presenta en el video [Movimiento en 2 posiciones](https://youtu.be/0nueENGsvWY).
