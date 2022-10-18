@@ -12,6 +12,8 @@ Para el cuarto laboratorio, se pretende cumplir con los siguientes objetivos:
 ### Movimiento entre dos posiciones.
 Para emplear el movimiento entre dos posiciones se usaron los drivers del repositorio [px_robot](https://github.com/fegonzalez7/px_robot), clonandolos a la carpeta src del workspace de catkin.
 
-Se deben lanzar los controladores de px_robot 
+Se deben lanzar los controladores de px_robot
+
 `roslaunch px_robot px_controllers.launch`
+
  y correr el script [twoPoseMovement.py]() ubicado en la carpeta scripts de px_robot desde VsCode o el IDE de preferencia. 
