@@ -23,3 +23,16 @@ Una vez se ejecuta el script, se envia la tecla h para ir a la posición de home
 Más adelante se modificó este publisher para poder emplear las cinco posiciones requeridas por la guia, teniendo en cuenta que estas posiciones están dadas en radianes. 
 
 El funcionamiento de este script se presenta en el video [Movimiento en 2 posiciones](https://youtu.be/0nueENGsvWY).
+
+### Movimiento a las cinco posiciones requeridas.
+Para el movimiento a las cinco posiciones deseadas, se empleó el script de python para movimiento entre dos posiciones completando las 5 posiciones requeridas en las teclas q,w,e,r y t, respectivamente para las posiciones 1, 2, 3, 4 y 5.
+
+Posicion 1: 0 0 0 0 0 
+
+Posicion 2: -20 20 -20 20 0
+
+Posicion 3: 30 -30 30 -30 0
+
+Posicion 4: -90 15 -55 17 0
+
+Pisicion 5: -90 45 -55 45 10
