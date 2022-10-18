@@ -16,4 +16,10 @@ Se deben lanzar los controladores de px_robot
 
 `roslaunch px_robot px_controllers.launch`
 
- y correr el script [twoPoseMovement.py]() ubicado en la carpeta scripts de px_robot desde VsCode o el IDE de preferencia. 
+ y correr el script [twoPoseMovement.py](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/2bcd1f2b9ee8b135f32ef9207688d5fb70475f71/Laboratorio%204/catkin_ws/src/px_robot/scripts/twoPoseMovement.py), ubicado en la carpeta scripts de px_robot desde VsCode o el IDE de preferencia. 
+
+Una vez se ejecuta el script, se envia la tecla h para ir a la posición de home (0 0 -90 0 0), o f para ir a la posición de servicio (-45 45 45 45 0). 
+
+Más adelante se modificó este publisher para poder emplear las cinco posiciones requeridas por la guia, teniendo en cuenta que estas posiciones están dadas en radianes. 
+
+El funcionamiento de este script se presenta en el video [video](linkvideo).
