@@ -9,10 +9,17 @@ Para el cuarto laboratorio, se pretende cumplir con los siguientes objetivos:
 ## Trabajo realizado:
 ### Parametrización del manipulador.
 Se utiliza un calibrador para medir las distancias entre articulaciones. Luego se arma un diagrama indicando las dimensiones del manipulador y los marcos de referencias de cada eslabón con el fin de obtener los parámetros DH:
-![image](https://user-images.githubusercontent.com/42346344/196817558-463f9294-d767-4aeb-8590-419ab667d523.png)
-Se arma una tabla de parámetros DH:
-![image](https://user-images.githubusercontent.com/42346344/196818107-199fbef6-d08e-48bb-9a4b-5e4242244bfc.png)
 
+![image](https://user-images.githubusercontent.com/42346344/196818585-0f37704c-1b57-4748-be52-a57e7f8459be.png)
+
+
+Se arma una tabla de parámetros DH:
+
+![image](https://user-images.githubusercontent.com/42346344/196818530-c4562fe7-744c-452a-8a4a-8a3767490331.png)
+
+Con la ayuda del toolbox de Peter Corke para Matlab se arma el modelo cinemático del robot, cuyo código puede encontrarse [aquí](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/Lab4.mlx). De dicho código se obtiene el siguiente modelo cinemático:
+
+![image](https://user-images.githubusercontent.com/42346344/196823161-1d03165f-58cb-4560-a0a9-6657b40cb9d0.png)
 
 
 ### Movimiento entre dos posiciones.
