@@ -21,6 +21,35 @@ Con la ayuda del toolbox de Peter Corke para Matlab se arma el modelo cinemátic
 
 ![image](https://user-images.githubusercontent.com/42346344/196823161-1d03165f-58cb-4560-a0a9-6657b40cb9d0.png)
 
+Ya con el modelo cinemático se realiza la simulación de las posturas solicitadas en la guía de laboratorio utilizando el método Plot de la clase SerialLink del toolbox de Peter Corke:
+
+Para la posición 1 [0 0 0 0 0] se obtiene:
+
+![Pos1](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/Pos1.jpg)
+
+Para la posición 2 [-20 20 -20 20 0] se obtiene:
+
+![Pos2](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/Pos2.jpg)
+
+Para la posición 3 [30 -30 30 -30 0] se obtiene:
+
+![Pos3](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/Pos3.jpg)
+
+Para la posición 4 [-90 15 -55 17 0] se obtiene:
+
+![Pos4](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/Pos4.jpg)
+
+Para la posición 5 [-90 15 -55 17 0] se obtiene:
+
+![Pos5](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/Pos5.jpg)
+
+Para la posición de home acordada [0 0 -90 0 0] se obtiene:
+
+![PosHome](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/PosHome.jpg)
+
+Para la posición de servicio acordada [-45 45 45 45 0] se obtiene:
+
+![PosServ](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%204/PosServ.jpg)
 
 ### Movimiento entre dos posiciones.
 Para emplear el movimiento entre dos posiciones se usaron los drivers del repositorio [px_robot](https://github.com/fegonzalez7/px_robot), clonandolos a la carpeta src del workspace de catkin.
@@ -40,12 +69,12 @@ El funcionamiento de este script se presenta en el video [Movimiento en 2 posici
 ### Movimiento a las cinco posiciones requeridas.
 Para el movimiento a las cinco posiciones deseadas, se empleó el script de python para movimiento entre dos posiciones completando las 5 posiciones requeridas en las teclas q,w,e,r y t, respectivamente para las posiciones 1, 2, 3, 4 y 5.
 
-Posicion 1: 0 0 0 0 0 
+Posición 1: 0 0 0 0 0 
 
-Posicion 2: -20 20 -20 20 0
+Posición 2: -20 20 -20 20 0
 
-Posicion 3: 30 -30 30 -30 0
+Posición 3: 30 -30 30 -30 0
 
-Posicion 4: -90 15 -55 17 0
+Posición 4: -90 15 -55 17 0
 
-Pisicion 5: -90 45 -55 45 10
+Posicion 5: -90 45 -55 45 10
