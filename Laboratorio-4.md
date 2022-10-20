@@ -77,4 +77,9 @@ Posición 3: 30 -30 30 -30 0
 
 Posición 4: -90 15 -55 17 0
 
-Posicion 5: -90 45 -55 45 10
+Posición 5: -90 45 -55 45 10
+
+Se ejecuta el script de Python correspondiente y se registra en video el movimiento del robot en las 7 posturas establecidas. 
+
+## Resultados obtenidos:
+Se puede ver el video del robot moviéndose en este [link](https://www.youtube.com/watch?v=o4PufEC_p-I&feature=youtu.be).
