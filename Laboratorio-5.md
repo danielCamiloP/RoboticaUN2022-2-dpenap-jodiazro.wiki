@@ -15,4 +15,4 @@ Ya con el modelo planteado se construye un programa que entregue los valores de 
 
 Se transcribe la función de matlab obtenido anteriormente a un nuevo script en Python, esto con el fin de que reutilizar los programas utilizados en laboratorios anteriores, quienes ya estaban configurados con ROS. 
 
-#Generación de trayectorias.
+## Generación de trayectorias.
