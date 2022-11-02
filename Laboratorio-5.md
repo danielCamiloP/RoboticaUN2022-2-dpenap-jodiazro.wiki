@@ -18,7 +18,10 @@ El código utilizado para obtener las ecuaciones anteriores se encuentra en este
 
 Ya con el modelo planteado se construye un programa que entregue los valores de los ángulos de los actuadores a partir de una posición y un ángulo deseado, esto con la ayuda de la función _matlabFunction_, la cual construye un script de Matlab a partir de una expresión simbólica. Se puede ver dicho script en el siguiente [enlace](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%205/tf2qPincher.m).
 
-Se transcribe la función de matlab obtenido anteriormente a un nuevo script en Python, esto con el fin de que reutilizar los programas utilizados en laboratorios anteriores, quienes ya estaban configurados con ROS. 
+Se transcribe la función de Matlab obtenido anteriormente a un nuevo script en Python, esto con el fin de que reutilizar los programas utilizados en laboratorios anteriores, quienes ya estaban configurados con ROS. 
 
-## Generación de trayectorias.
+### Generación de trayectorias.
+Primero se implementaron algunas funciones en Python que emulaban una trayectoria generada por Gcode. La primera función implementada fue _lineInterp_, la cual retornaba una matriz a partir de 5 argumentos: número de puntos, coordenada x inicial, coordenada y inicial, coordenada x final, coordenada y final. Los vectores columna de dicha matriz retornada representaban los puntos interpolados de la trayectoria lineal deseada entre un punto inicial y un punto final.
 
+
+Para la generación de las trayectorias se diseñó primero un archivo DWG con las figuras que el robot deseaba realizar. Posteriormente se usó un programa que generaba un programa en G-code a partir de un archivo DWG para obtener las trayectorias necesarias para llevar a cabo los dibujos por parte del Pincher.
