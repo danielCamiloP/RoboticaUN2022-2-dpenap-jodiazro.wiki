@@ -9,4 +9,4 @@ Para el cuarto laboratorio, se pretende cumplir con los siguientes objetivos:
 
 ## Trabajo realizado
 # Modelo cinemático inverso
-A partir de la geometría del Pincher y los parámetros obtenidos en el anterior laboratorio.
+A partir de la geometría del Pincher y los parámetros obtenidos en el anterior laboratorio se plantea un modelo geométrico de cinemática inversa, el cual es implementado en matlab con la ayuda del toolbox de matemática simbólica. Se obtuvieron las siguientes ecuaciones:
