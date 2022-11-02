@@ -8,7 +8,7 @@ Para el cuarto laboratorio, se pretende cumplir con los siguientes objetivos:
 4. Operar el robot usando ROS a partir de trayectorias generadas en MATLAB o Python.
 
 ## Trabajo realizado
-# Modelo cinemático inverso
+### Modelo cinemático inverso
 Primero se establecen los parámetros de entrada de nuestro modelo cinemático inverso. Se establecen las coordenadas x, y, z, y el ángulo respecto al plano horizontal de la pinza. A partir de la geometría del Pincher y los parámetros obtenidos en el anterior laboratorio se plantea un modelo geométrico de cinemática inversa, el cual es implementado en Matlab con la ayuda del toolbox de matemática simbólica. Se obtuvieron las siguientes ecuaciones:
 
 ![image](https://user-images.githubusercontent.com/42346344/199380855-84185367-0201-4f54-b379-80ae673593ac.png)
