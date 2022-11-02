@@ -30,6 +30,8 @@ Las funciones _arcInterp_ y _getQarc_ tienen una implementación similar a las a
 Todas estas funciones junto a la de cinemática inversa se encuentran en este [código](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%205/catkin_ws/src/px_robot/scripts/iKinePincher.py). 
 
 ### Generación de trayectorias
-Para la generación de las trayectorias se diseñó primero un archivo DWG con las figuras que el robot deseaba realizar. Posteriormente se usó un programa que generaba un programa en G-code a partir de un archivo DWG para obtener las trayectorias necesarias para llevar a cabo los dibujos por parte del Pincher. 
+Para la generación de las trayectorias se diseñó primero un archivo DWG con las figuras que el robot deseaba realizar. Posteriormente se usó un programa que generaba un programa en G-code a partir de un archivo DWG para obtener las trayectorias necesarias para llevar a cabo los dibujos por parte del Pincher. Se puede apreciar una vista del archivo DWG diseñado en la siguiente imagen:
+![image](https://user-images.githubusercontent.com/42346344/199388896-71ffd60f-a1a6-4e74-a56a-7176a62d6008.png)
 
-A partir del script en G-code obtenido y el 
+
+A partir del script en G-code obtenido y el script de Python realizado en el laboratorio anterior se implementan las funciones que el manipulador ejecutará para recoger el marcador, hacer los dibujos y dejar el marcador. Para cada función de dibujo se utilizan las funciones del archivo _ikine.py_ mencionadas anteriormente de manera análoga a como se llaman las instrucciones en el script de G-code. Se asigna una tecla a cada función de dibujo, función de recogida o liberación de marcador, y a la función de reposo (La cual deja el marcador elevado sobre su base). Se arma el programa de tal manera que no pueda dibujar sin antes haber agarrado el marcador. Véase el código en este [enlace](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%205/catkin_ws/src/px_robot/scripts/drawBot.py)
