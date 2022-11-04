@@ -38,4 +38,14 @@ A partir del script en G-code obtenido y el script de Python realizado en el lab
 
 ### Operación en ROS usando Python
 
-El funcionamiento del programa [drawbot.py](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/39a6eceeb66bc449ed5e33ef6b3b41c971a32026/Laboratorio%205/catkin_ws/src/px_robot/scripts/drawBot.py) se puede observar en el siguiente [video](https://youtu.be/DM1aI3pVSao).
+El funcionamiento del programa [drawbot.py](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/39a6eceeb66bc449ed5e33ef6b3b41c971a32026/Laboratorio%205/catkin_ws/src/px_robot/scripts/drawBot.py) se puede observar en el siguiente [video](https://youtu.be/DM1aI3pVSao), acelerado a 5 veces la velocidad real del proceso para poder ver el funcionamiento de forma general, o la versión inédita, en el siguiente [enlace](https://youtu.be/CYcfmOCSHRc).
+
+Adicionalmente, se presenta un análisis del error que tuvo nuestra implementación:
+
+![image](https://user-images.githubusercontent.com/37418973/200063159-8c194ba2-2574-4d74-b49b-fb79fdee10c6.png)
+
+Como se puede apreciar, el dibujo planeado en Autocad no se asemeja al dibujado por el manipulador. Un análisis más juicioso viendo los puntos equidistantes nos indica un error promedio de 4,4 mm.
+
+![image](https://user-images.githubusercontent.com/37418973/200063442-7ff43c99-bcba-403d-82b5-5118adbe03d8.png)
+
+
