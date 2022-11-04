@@ -35,3 +35,7 @@ Para la generación de las trayectorias se diseñó primero un archivo DWG con l
 
 
 A partir del script en G-code obtenido y el script de Python realizado en el laboratorio anterior se implementan las funciones que el manipulador ejecutará para recoger el marcador, hacer los dibujos y dejar el marcador. Para cada función de dibujo se utilizan las funciones del archivo _ikine.py_ mencionadas anteriormente de manera análoga a como se llaman las instrucciones en el script de G-code. Se asigna una tecla a cada función de dibujo, función de recogida o liberación de marcador, y a la función de reposo (La cual deja el marcador elevado sobre su base). Se arma el programa de tal manera que no pueda dibujar sin antes haber agarrado el marcador. Véase el código en este [enlace](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/main/Laboratorio%205/catkin_ws/src/px_robot/scripts/drawBot.py)
+
+### Operación en ROS usando Python
+
+El funcionamiento del programa [drawbot.py](https://github.com/danielCamiloP/RoboticaUN2022-2-dpenap-jodiazro/blob/39a6eceeb66bc449ed5e33ef6b3b41c971a32026/Laboratorio%205/catkin_ws/src/px_robot/scripts/drawBot.py) se puede observar en el siguiente [video](https://youtu.be/DM1aI3pVSao).
